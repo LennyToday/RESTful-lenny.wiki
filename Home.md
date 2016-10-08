@@ -1,0 +1,21 @@
+Welcome to the RESTful-lenny wiki!
+
+#### Sources
+* http://textsmili.es
+* https://textfac.es/
+
+
+#### Proposed Features:
+* Return "seed" with randomly generated lenny.
+* Return multiple random lenniez. User can specify a query parameter to determine how many different lenniez should be generated.
+* Customisation- user can pass in query parameters to the random endpoint to determine what parts to use
+    * Both ears- Can specify individual ears
+    * Both eyes- Can specify individual eyes
+    * Mouth
+    * Any parts not specified will be randomly picked
+    * This could also be applied to the /lenny endpoint and instead of using random parts for the non-specified parts, the default lenny's parts will be used
+* Named lenny's- can POST to /lenny to save a lenny face with a name
+    * We should save some famous people as lenniez
+* Selection by mood- 
+    * User can pass a mood to the random lenny generator to get a lenny best suited for that mood
+* Face-to-lenny using image recognition
