@@ -5,10 +5,11 @@ Welcome to the RESTful-lenny wiki!
 * https://textfac.es/
 * https://www.youtube.com/watch?v=wGlBwW7f5HA
 
+#### Donged Features:
+* Return multiple random lenniez. User can specify a query parameter to determine how many different lenniez should be generated.
 
 #### Proposed Features:
 * Return "seed" with randomly generated lenny.
-* Return multiple random lenniez. User can specify a query parameter to determine how many different lenniez should be generated.
 * Customisation- user can pass in query parameters to the random endpoint to determine what parts to use
     * Both ears- Can specify individual ears
     * Both eyes- Can specify individual eyes
